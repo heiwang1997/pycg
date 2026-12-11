@@ -2,7 +2,7 @@
 
 ## Environment setup
 
-- For projects / enviroments that would modify / develop pycg, use `develop`:
+- For projects / environments that would modify / develop pycg, use `develop`:
 ```shell
 pip install -e .[all]
 ```
